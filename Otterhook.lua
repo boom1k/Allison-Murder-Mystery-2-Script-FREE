@@ -16,6 +16,7 @@ Build.IconPng = {
 	["cfgSave"] = { w = 18, h = 18, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAACGklEQVR4nOybAY6DIBBFx80ezJ6s9mRlT+ZKAlljSj+jM0A3/yXGRIjiC+Iw4peQt3wJeQsFASgIQEEACgJQEICCAEMIWtd13rbn+scSj8kATNKZJOJZKH5M07RIR7r2oNhTpCwnck91utGtB6Ubv1dW79aTughSysl0kdRc0Ek5meaSmgq6KCfTVFIzQUZyMs0kNRFkLCfTRJK7oBgAbrtZfHCX5CrIWU4mbJJu4oRboGgkJ1TUmdO1XHARpJDzSFuJH1CecZNkKihPOqVSTs34kepUS7Ke5JoJ2k0654rqqsFVIym2wVKSZQ+aK+udevMoJEXMQgoTQYo459JrWfm4zWJAy3THzSJmUT5ul7ESFEB5lIPqVJMkucU+e0wEpZsPhWJTOYdrliSZRdiWj9gxpokR7uQhJ7OTdLzuIkaMkJNepDzAd0mS7eFnHwAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCqAQdlso9ey9uquFqm6sF7VaDzelQ3N9HWUv4Cos2a3pQKWfj9lXTgMttHmEMCifLmtBdUEqbvvpK8fBM19ZSnXKNI1zxJBtiQBozQjpnkItYtHkoQdZYtJlxEICCABQEoCAABQEoCPAtBnzCpPUsJnHQJ8I4yAgKAlAQQCMoyP+hdrWsbgFVo38vvFH926GehX/4Kz1o0yhDpilGgoM0gIIAFASgIAAFASgIQEGAXwAAAP//dPU69AAAAAZJREFUAwA+e/yaVuG3pgAAAABJRU5ErkJggg==" },
 	["cfgLoad"] = { w = 18, h = 18, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAACCElEQVR4nOyaYY6DIBCFx2YPZk+mnkxu5kqCWdOsPgZnEJv3/WlTidJPwHGGl5BTXkJOoSAABQEoCEBBAAoCUBDgRxphWZY+fe27rhulETppgFXOuH4MHz9PLYi6XVAaOfPB4fcqKciNtLAG9YXHqsBFGkBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFAUwFrdnBeflj3OWZXfG8rpmglFfudz/FHPPsKSmeOxr557qDGGEi6CDpvuEiCeSye6tr1lqD5iTRBCBnoxcDrASFjDaDhaR0DiTHDBNBqTQTMppekgSm8h6zmprlFJsy2xVJUsiJBDHCTFAaRW9xGEkKOUGMi40uldUYl0jeIrmNuqHw+J6winmLMW6lZ4WkINefOC5yIq61eYWkK7jJibjGQanjuYt3Ca5yIu6BYnrcekiavOVEqm1/UT6mEdX2DlXdH2QkqerGKtUUS2/PW2pB/X5lMN3Uci73Obfhyd1XB2aFI6lEzigX+6wRtByeZEWUKCUVTSuLPt+WclVMt1s3c966DTj+8XSTj0YSN3Gm0fEZUAZpQE7ktjWoBo9eg54CBQEoCEBBAAoCUBDAJFC0LAq2hkkc9EQYBxlBQQAKAmgEBfkesrOaqpfMSnUub1SlotJM4FMJ2hRKk2mKluAiDaAgAAUBKAhAQQAKAlAQ4BcAAP//gtSAvAAAAAZJREFUAwAjOwuEJfr/PQAAAABJRU5ErkJggg==" },
 	["cfgDelete"] = { w = 16, h = 16, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABzUlEQVR4nOybQY6DMAxFTTUHoydr52TlZky+JpW6QGAntlPp50kVCyJiP0IISXoTcm5CzhQg5EwBQs4UIOTQC/gRI/u+r+WAnyzL8pQvoCemRVuwVPIsh8fBqXupdJMB1MRfB6fUMVkE7Cen0yWcJP9GFZOqD6h3/4xXDSgFRfJgFQWenWCKBGXyarQCNmW5UAneyQNLH4CKV2Vx9z7BmPxW6r9rCloegV9DWdeW0HDn1bGqW0BjIN0tIbpOkwCRXAkZdZkFgIzAskQ3CQCRAWa2smYBICLQ7H6mSwDwDHhEJ9stAHgEPiJ54CIA9CQwKnngJgC0JFKPQ5IHrgJAxHj9A/chtrsAECQhZM4hRABwlhA24RImADhJCEsehAoAnRJCkwfhAkCjhPDkAf26wHwEJBDqTpD6NUg9EKIeClN/DFF/DlNPiFBPiVFPilJPi1MvjFAvjVEvjo58V0fWbZkPeBjK+o7W/q+l2vBQUcdq2SS1io6YjxabhFW7QcN7RijssxVYJWgKeQoITf5Nw+Nwfj1NIa9NiZ5cxVTiUeWmagEX1tOTBxcxxWySAh+7RrcRiR/RE1PKusA3M/8wIeRMAULOFCDkTAFCzh8AAAD//0YICeoAAAAGSURBVAMAHHFf8pcOU4UAAAAASUVORK5CYII=" },
+	["plFling"] = { w = 16, h = 16, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACHUlEQVR4nOybAW7DIAxFf6rda+nJmp6s9GRZrGVaVIXEBowJ8KRpUkQi/g8YbNIbGueGxukGoHG6AWicbgAapxuAxvlCBuZ5Hpd/D+jzHoZhktwwQJlF/IQ84rfcFyMcp6HqFMj45j8ZuQ2zTAEDvrkNVUcAdxhakmMVeKJg1IPgH2swjIGG9chs65bRd+c0zGZADGswfQluYRtQfBAMEC+iaAO0xRPFGpBDPBG0ClDnlr/X/M+EhAjEO0QiNmDTuXFz+UGGIAEC8RTk3ohEZMBJ50ZEIhGfapPFjgHac9JCPMEygNm54B2flXji1ABu56R5uPT5UBBPHBogDEhirMUTXgO0O1eCeOJoBFQvntg1gLmxubx4wjcCzspYVYgnQnKBasQTvp2g81yvSjyxa8BaTNhubBwqFE94p8C6sZkQQeniCbV6wBXEEypV4YziHSJJbkDON39wP7tOkNQAo2H/mYU6SWKWrCxuPefX3auTPjuJAVcJeHtErwJXFk9EGXB18USwATWIJ4LPBaBcL9A8d9giDoKGlSL2gacEkQHWZbLlmclPs6UGzIxmalmjhgGSg5GJ0UwzZVb50oTt6Hr2Nx40Ua0XaLx9QrIKHCUY6sUSKCExwHmuX7pSFLIMTvj9YOkZ0zHNgCrB5CMp5uezWXaQVgacvf2izwW0yZo7WP1ewHmuZ0+cTAxIee4Q3Rc0Tv/NEBqnG4DG+QEAAP//rrijuwAAAAZJREFUAwDk9VXW9AzSygAAAABJRU5ErkJggg==" },
 	["plFriend"] = { w = 16, h = 16, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACC0lEQVR4nOyagY6DIAyG67L3Ovdkm0827sk8e4GL4SYt0qJYvmSZiYrtb1uxeAPj3MA4XQAwThcAjNMFAON0AcA4dyhgnufRbz6jXd9hYxiGF5RfA39fn65ROv4AO/BGPb1hHKYcQ1dOP5mnTMvPLddwkEm2AItxL+AbFkMKoT1+TJYAi3Fv4N/1LTaNFBofI+HBPZgtgJBxgX9Gao+/Besp4MNyBDlG77Dm+C/OgWQEFOYkxeT/tcZ/UIWRI8AM7UKmQjIFuGF0YsbVXOUjFmaCyfRKpkDj4f/Hkgabfpp4F0ilwX3PSVeivw6DccwL0J8CYBxKAAftM6V2UgJMcHGKeoItQHWIbsTJDtpOAzKCOUXw0mlACtBwFLAapNzH4GWjgCVAg1HAbo/ntsWbmBmmZn4xuTNBdr/9QLLSNUsAnwpnrge6K0MB4UUMKbJWhAK7BEBOJsIu55HdAiBnESGn6MWUvg6foR4UFeaiCEB88/QNx0AufVEUN0S8AXgXHNTDgYDzSHEErKlUE3YXvE+ICoAoiyDqPCLeE/QGahRHcecRlaaon41JijBpOI+Ip8AaoY8rsqe3OagKgBQ+JkUqfQp1AQKZxdFphXxMtYWRjOI41XIeqRYBAaIuqId8TPWlMV/Q4pkjbld3/tceOJDwEZZmlac4VIAz0FeHwThdADBOFwCMY16AHwAAAP//1OlWBwAAAAZJREFUAwB4BrapAfGN3QAAAABJRU5ErkJggg==" },
 	["plPriority"] = { w = 16, h = 16, b64 = "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAD4ElEQVR4nOybv09UQRDH54jSWWBhRWEhf4CAgU6gsTNBYwgmWpCYWFgrBZFALPBqiktMLDCBEIIkWtkgdhI9/AcsKKgopLDT4vyODJcDdufN7vtxJO99ksmG29m3M/P219tdeqjk9FDJuURdoNVqjbl+r9VqO1QwNSoYcf6zJ3u86CCUvgtUAaCSUwWASk4hswBG/jtIJiAjkEHIFY/qb8geZBeyjRnhE+VMbgGA0+zoDOQhpI/iOIKsQt4iGHuUA5kHQByfhTygbNmALGUdiEwDAOdfI3lO+VJHEF5QRmQSADh+E8kbyBAVQxPyBIH4QSlJHQA4fw/JGqSXiuUPZBpBeE8pSDUNwvlHSDbJ7nxT9H1sio4FrnNTbIgmOgDy5lcMqoeQRcgA3tYw0mVFd1l0BqTMISWzIrZEERUA6fNrBlV2oh9OzUN+khHW5TJcVp6RxJrYFEzsfgAPeFqz52b8FE589+TvkAGU/4tkHs59RNog/yDbKzYNUyDBg6BhqtuCTInxmYF6LyNZh0wqasFTZFAAZJGjDVJbMCC6Pxpt4FFfC8JQyGIpdAyYVfI4MFOUP1OkvwTNxnOYW4Dh7d9S+nymwBbu698UFXMrCGkBM0reYlHOM1KXNjtotp5+llURUf9F7q86nqv7sx70DPbwoHgAuebIPoI9V8mAqQXI97zvk7ZRtPOM1NnwZPeJzYlYu8CEkveOuodWt2ZzG2sARjy/N0NWeFkjdfsG5hEycGol6DuxoeNtLBf7nWWKOtQ4Y+c+uVeIg5YTqNqZh/pObCzs4MHjVACwle0co3jaJ1DVtjiVnCoAVHKqk6HOP5Rp8AO5T3N4D6+9xdWlafAZ5L5DjU+Z7rrKO6fBhAq5wG1HVlP28LoGbOMPI9c64AtsG0sqb+0Cu57fh2DADeoSUrdvm2yXDFgDsK3kpdqWTolWt2Zzm+pzmOysen5nA+aoeObI7TyzSkaqLTEyIg/cUFQa0ixzRepoKCobee4KLyl5PBqvU/6sk34Krdl4jqAASGTrisok79vn0RL4mYYzgXroBYqo43Fl8XGC92hMVnHznnILrtWk9HntaOx/nTGLstgA8EHkV0o+Fuet61edU2TIVVlpSTzavyQdviswGnNhIupjSCqaNqiy4QdwZCFkxci6XIaO5/kk55np2NsiqW6IyOUEyx2BE7hr7JP744Xhj6vrFHbV5jGcj96Zrq7IUErEgFGyX23JAq5rNK3zTCYbItz/ZASuU/7wVDdcy+CGGFNdlKScKO1VWRelvCzto1X9z9DFogoAlZwqAFRyCp8FmFL/6+xFo/Rd4B8AAAD//xfL/hsAAAAGSURBVAMAlWtzQ5O5ZCYAAAAASUVORK5CYII=" },
 	["otter"] = { w = 22.5, h = 18, b64 = "iVBORw0KGgoAAAANSUhEUgAAAFwAAABICAYAAAB7qJLVAAAEs0lEQVR4nOycjXazIAyGY893X0uvrHplS6/Mr6ywUeUngYDW+pzT1W4W8BWSEHAXOOnKBU66cgremVPwzvyDCuZ5Ru8jMr9GwzAQfCgDCLEi34AvcAp6vO6PGzDCh8AW/CH0+Hj7Ah2hQ0yfIHxWcNujv6Ef1yObnKTT3EBsw7cdTYckKri96N5iO269RH/UY27wbN/H1vUOkUaM8HSMW9PUvBiRIe6T6PG6g3JUFRN8Bh5k3yfm+Wjfuc7XXOwVGpERfImKUx8CjRgh37tVhGDW1Sx6KRzJVe0ZvMoRePG16jDnim5+tBDes9kS4YtFH2yl3KE1NbpoBJ6DbmZiegk/CIZV04mJoB2t7fpoD7nCi3QZuA7yUag4DSCFO9I6tWWEBqKbOJwY53GjkFrujHMIOmAF5F43e95wAaGY3kRhhAoi5RDjq5ybokIL0S824sgVas5xwwy9CopmohXldE9wFYiOyfLcQcp+OpsZOOfFgXmhpc99KVKqnIRPaeosc3B9nSUaOktXfJZ3+u41COEZ2uHidbOmAznl7BiJ6Y06W1EPt+eN9vAlx8Dw6svRECsn28MjK03NV5I0erlY8JrGVJZD8OxludnwXlIBQRPom5R7oiKEDmTqMX/jxOm3hu0lwbkYaseFWRhrJlr5dwOCDk1SywUma9UOrtPEbLiTDp+uzGG+hxx8DhKcu9LtV3DG3WPlOWDdIHMTMPfF0pg+AkIBdsXn203IlEzTi27LfSkTxIVF69BenJLXqJgzu9nzfj4EYnLzHU2xDdLZMwbaYNr9BesOZHwdQiGhBQhJ6EMVlRPo2ewlV669zUUey8hKGKms2hOy4QR8EMpBaANbbEtXvxHa6lY1ZDpD8BfOiic+c7/tGOamkjmo2lu4MdKeHOILOtNy9yxBOyalaTxCZ1oITvDsfWZaO0GDxYveKVpNNEwK2Xe3su4++8KM3mZQA8Jnge6gVHBxbjrWK0vCrEzoOiXqQq8uhA2oDQurseIQKJEQ20xs/Hx9T8gdlNpwBF207PyqHNOr7YhA2AHFTlMzBWrtPkEdMVOinTYo4Tf1vRJcEG6pztCsTyBQpOPEhk1NWIjaF1QpOvkf5vCC9ubEBCfgcWskutimB0Ymwg7RmPi0EH20WTqu8BT4ncq0PeCrxOX6vmVIVFLibJxAaivoti1oP8Y28k+BPLskzZyCwD4JYeuu2k8eXUWfZU8H1EDQ4FlNRcFr2Z3gDtWdVXsRfLmAkbLh6kmnDOpRzw6g5S+igitNRqR0z083ZrXXJ7kTqtECb5LlECxlDyYldC2XzBcI+vZyguMQNMmcOLynLb/DMYimiLOCd+zl9M4rOVy4M82WvZzg2SPUQsKNmVIdR/r/Ut5h79+WZOcSoojgFD0NJ8ISJa+0l8MOBsvsFsW8G0z7984keTC2qAI4cUyS6KpqVnf2dPnzRFULEKWrMweAgP9UxwtaeYsRPid6qUojqwhumMv+38i7MQ2Vs2E1wR0H7e3VQjvUBXccRHgCva3RPzQT3PGGpoYgsBNYi+aC+3gr8LHV960gUO7JMboKHsLb94HQHnIHPcQNsbngn0bLZ3xOApyCd+YUvDP/AQAA//9y8VwPAAAABklEQVQDADrnerniNC/aAAAAAElFTkSuQmCC" },
@@ -1101,37 +1102,46 @@ function Build.PlayerCard(parent)
 	local n1_3 = N("TextLabel", { Name = "user", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 53, 0, 27), Size = UDim2.new(1, -99, 0, 14), BackgroundTransparency = 1, Text = "@otterhook", TextSize = 12, TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.Font, TextColor3 = Color3.fromRGB(110, 110, 122) }, n1)
 	P["user"] = n1_3
 	Th(n1_3, { TextColor3 = "Dim Text" })
-	local n1_4 = N("TextLabel", { Name = "team", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 239, 0, 9), Size = UDim2.new(1, -285, 0, 14), BackgroundTransparency = 1, Text = "Defenders", TextSize = 12, TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.Font, TextColor3 = Color3.fromRGB(215, 215, 222) }, n1)
+	local n1_4 = N("TextLabel", { Name = "team", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 188, 0, 9), Size = UDim2.new(1, -234, 0, 14), BackgroundTransparency = 1, Text = "Defenders", TextSize = 12, TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.Font, TextColor3 = Color3.fromRGB(215, 215, 222) }, n1)
 	P["team"] = n1_4
 	Th(n1_4, { TextColor3 = "Text" })
-	local n1_5 = N("TextLabel", { Name = "info", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 239, 0, 25), Size = UDim2.new(1, -285, 0, 13), BackgroundTransparency = 1, Text = "124 studs", TextSize = 11, TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.Font, TextColor3 = Color3.fromRGB(110, 110, 122) }, n1)
+	local n1_5 = N("TextLabel", { Name = "info", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 188, 0, 25), Size = UDim2.new(1, -234, 0, 13), BackgroundTransparency = 1, Text = "124 studs", TextSize = 11, TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.Font, TextColor3 = Color3.fromRGB(110, 110, 122) }, n1)
 	P["info"] = n1_5
 	Th(n1_5, { TextColor3 = "Dim Text" })
-	local n1_6 = N("Frame", { Name = "tag", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -89, 0, 16), Size = UDim2.new(0, 58, 0, 16), BackgroundColor3 = Color3.fromRGB(120, 160, 252), BackgroundTransparency = 0 }, n1)
+	local n1_6 = N("Frame", { Name = "tag", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -128, 0, 16), Size = UDim2.new(0, 58, 0, 16), BackgroundColor3 = Color3.fromRGB(120, 160, 252), BackgroundTransparency = 0 }, n1)
 	P["tag"] = n1_6
 	Th(n1_6, { BackgroundColor3 = "Accent" })
 	N("UICorner", { CornerRadius = UDim.new(0, 5) }, n1_6)
 	local n1_6_1 = N("TextLabel", { Name = "tagText", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 0, 0, 0), Size = UDim2.new(1, 0, 1, 0), BackgroundTransparency = 1, Text = "PRIORITY", TextSize = 10, TextXAlignment = Enum.TextXAlignment.Center, TextYAlignment = Enum.TextYAlignment.Center, FontFace = Build.FontBold, TextColor3 = Color3.fromRGB(12, 12, 16) }, n1_6)
 	P["tagText"] = n1_6_1
 	Th(n1_6_1, { TextColor3 = "Window Background" })
-	local n1_7 = N("Frame", { Name = "friend", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -48, 0, 7), Size = UDim2.new(0, 34, 0, 34), BackgroundColor3 = Color3.fromRGB(21, 21, 27), BackgroundTransparency = 0 }, n1)
-	P["friend"] = n1_7
+	local n1_7 = N("Frame", { Name = "act", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -88, 0, 7), Size = UDim2.new(0, 34, 0, 34), BackgroundColor3 = Color3.fromRGB(21, 21, 27), BackgroundTransparency = 0 }, n1)
+	P["act"] = n1_7
 	Th(n1_7, { BackgroundColor3 = "Element" })
 	N("UICorner", { CornerRadius = UDim.new(0, 7) }, n1_7)
 	local n1_7S = N("UIStroke", { Color = Color3.fromRGB(30, 30, 38), Thickness = 1, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, n1_7)
 	Th(n1_7S, { Color = "Border" })
-	local n1_7_1 = N("ImageLabel", { Name = "friendIcon", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 9, 0, 9), Size = UDim2.new(0, 16, 0, 16), BackgroundTransparency = 1, Image = Build.IconAsset["plFriend"] or "", ImageColor3 = Color3.fromRGB(110, 110, 122) }, n1_7)
-	P["friendIcon"] = n1_7_1
+	local n1_7_1 = N("ImageLabel", { Name = "actIcon", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 9, 0, 9), Size = UDim2.new(0, 16, 0, 16), BackgroundTransparency = 1, Image = Build.IconAsset["plFling"] or "", ImageColor3 = Color3.fromRGB(110, 110, 122) }, n1_7)
+	P["actIcon"] = n1_7_1
 	Th(n1_7_1, { ImageColor3 = "Dim Text" })
-	local n1_8 = N("Frame", { Name = "prio", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -8, 0, 7), Size = UDim2.new(0, 34, 0, 34), BackgroundColor3 = Color3.fromRGB(21, 21, 27), BackgroundTransparency = 0 }, n1)
-	P["prio"] = n1_8
+	local n1_8 = N("Frame", { Name = "friend", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -48, 0, 7), Size = UDim2.new(0, 34, 0, 34), BackgroundColor3 = Color3.fromRGB(21, 21, 27), BackgroundTransparency = 0 }, n1)
+	P["friend"] = n1_8
 	Th(n1_8, { BackgroundColor3 = "Element" })
 	N("UICorner", { CornerRadius = UDim.new(0, 7) }, n1_8)
 	local n1_8S = N("UIStroke", { Color = Color3.fromRGB(30, 30, 38), Thickness = 1, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, n1_8)
 	Th(n1_8S, { Color = "Border" })
-	local n1_8_1 = N("ImageLabel", { Name = "prioIcon", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 9, 0, 9), Size = UDim2.new(0, 16, 0, 16), BackgroundTransparency = 1, Image = Build.IconAsset["plPriority"] or "", ImageColor3 = Color3.fromRGB(110, 110, 122) }, n1_8)
-	P["prioIcon"] = n1_8_1
+	local n1_8_1 = N("ImageLabel", { Name = "friendIcon", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 9, 0, 9), Size = UDim2.new(0, 16, 0, 16), BackgroundTransparency = 1, Image = Build.IconAsset["plFriend"] or "", ImageColor3 = Color3.fromRGB(110, 110, 122) }, n1_8)
+	P["friendIcon"] = n1_8_1
 	Th(n1_8_1, { ImageColor3 = "Dim Text" })
+	local n1_9 = N("Frame", { Name = "prio", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -8, 0, 7), Size = UDim2.new(0, 34, 0, 34), BackgroundColor3 = Color3.fromRGB(21, 21, 27), BackgroundTransparency = 0 }, n1)
+	P["prio"] = n1_9
+	Th(n1_9, { BackgroundColor3 = "Element" })
+	N("UICorner", { CornerRadius = UDim.new(0, 7) }, n1_9)
+	local n1_9S = N("UIStroke", { Color = Color3.fromRGB(30, 30, 38), Thickness = 1, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, n1_9)
+	Th(n1_9S, { Color = "Border" })
+	local n1_9_1 = N("ImageLabel", { Name = "prioIcon", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 9, 0, 9), Size = UDim2.new(0, 16, 0, 16), BackgroundTransparency = 1, Image = Build.IconAsset["plPriority"] or "", ImageColor3 = Color3.fromRGB(110, 110, 122) }, n1_9)
+	P["prioIcon"] = n1_9_1
+	Th(n1_9_1, { ImageColor3 = "Dim Text" })
 	return P
 end
 
@@ -7081,6 +7091,7 @@ end
 -- runtime part: the Players page. Page:PlayerList draws the players of the server as full-width cards (Build.PlayerHead / Build.PlayerCard
 -- from build/override.jsx), in the style of the config rows. It replaces the table-style list of runtime/pages.lua and keeps its API:
 --   local list = page:PlayerList({ Callback = function(player | nil, statusLabel, teamLabel) end })   -- (a page with 1 column)
+--   page:PlayerList({ Action = { Tooltip = "Fling", Callback = function(player) end } })   -- a third button on every other player's card
 --   list.Player (the selected one), list.Players[name], list:Add(player), list:Remove(name), list:SetStatus(player, status)
 --   Library.OnPrioritize = function(name, status) end            -- "Priority" | "Friendly" | "Neutral"
 --   Library:GetPlayerStatus(player | name) -> status             -- for a script's ESP / aim code; kept while the menu is loaded
@@ -7255,10 +7266,30 @@ do
 			R.display.FontFace, R.user.FontFace, R.team.FontFace, R.info.FontFace = heavy, light, medium, light
 			R.display.Text, R.user.Text = player.DisplayName, "@" .. player.Name
 			-- the middle column takes what the row has left of the banner, tag and buttons
-			for _, l in { R.display, R.user } do l.Size = UDim2.new(0.5, -61, 0, l.Size.Y.Offset) end
+			local action = type(Data.Action) == "table" and Data.Action or nil
+			local split = action and 0.42 or 0.5
+			for _, l in { R.display, R.user } do l.Size = UDim2.new(split, -61, 0, l.Size.Y.Offset) end
 			for _, l in { R.team, R.info } do
-				l.Position = UDim2.new(0.5, 0, 0, l.Position.Y.Offset)
-				l.Size = UDim2.new(0.5, -153, 0, l.Size.Y.Offset)
+				l.Position = UDim2.new(split, 0, 0, l.Position.Y.Offset)
+				l.Size = UDim2.new(1 - split, action and -193 or -153, 0, l.Size.Y.Offset)
+			end
+			if not action then R.tag.Position = UDim2.new(1, -89, 0, R.tag.Position.Y.Offset) end
+			R.act.Visible = action ~= nil and not isMe
+			if R.act.Visible then
+				local s = edge(R.act, "Border")
+				local b = hit(R.act, 8)
+				local function lit(on)
+					paint(R.actIcon, "ImageColor3", on and "Accent" or "Dim Text")
+					paint(s, "Color", on and "Accent" or "Border")
+					paint(R.act, "BackgroundColor3", on and "Element Hover" or "Element")
+				end
+				b.MouseEnter:Connect(function() lit(true) end)
+				b.MouseLeave:Connect(function() lit(false) end)
+				b.MouseButton1Click:Connect(function()
+					if action.Callback then task.spawn(Library.SafeCall, Library, action.Callback, player) end
+				end)
+				Library.attachTooltip(b, action.Tooltip or "Action")
+				lit(false)
 			end
 			-- the team's colour comes from the game, not the theme
 			Library:ChangeItemTheme(R.team, {})
