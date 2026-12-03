@@ -1194,7 +1194,7 @@ function Build.Window(parent)
 	Th(n8S, { Color = "Border" })
 	local n9 = N("Frame", { Name = "pages", BorderSizePixel = 0, AnchorPoint = Vector2.new(0, 0), Position = UDim2.new(0, 14, 0, 69), Size = UDim2.new(1, -26, 1, -82), BackgroundTransparency = 1 }, root)
 	P["pages"] = n9
-	local n10 = N("Frame", { Name = "grip", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0), Position = UDim2.new(1, -3, 0, 451), Size = UDim2.new(0, 6, 0, 6), BackgroundColor3 = Color3.fromRGB(30, 30, 38), BackgroundTransparency = 0 }, root)
+	local n10 = N("Frame", { Name = "grip", BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 1), Position = UDim2.new(1, -3, 1, -3), Size = UDim2.new(0, 6, 0, 6), BackgroundColor3 = Color3.fromRGB(30, 30, 38), BackgroundTransparency = 0 }, root)
 	P["grip"] = n10
 	Th(n10, { BackgroundColor3 = "Border" })
 	return P
@@ -2284,6 +2284,13 @@ function Library:Page(Data)
 			S.bar.BackgroundColor3 = Library.Theme["Window Background"]
 			S.label.TextColor3 = Library.Theme["Dim Text"]
 			if window.Current and window.Current.Group == group then group.SubBar.Visible = #group.Pages > 1 end
+			if window.Current and window.Current.Group ~= group then
+				Library:ChangeItemTheme(group.T.bar, { BackgroundColor3 = "Window Background" })
+				Library:ChangeItemTheme(group.T.label, { TextColor3 = "Dim Text" })
+				group.T.bar.BackgroundColor3 = Library.Theme["Window Background"]
+				group.T.label.TextColor3 = Library.Theme["Dim Text"]
+				group.T.label.FontFace = Library.Font
+			end
 		end
 		return page
 	end
@@ -2319,6 +2326,7 @@ function Library:Section(Data)
 	S.content.AutomaticSize = Enum.AutomaticSize.Y
 	S.content.Position, S.content.Size = UDim2.new(0, 5, 0, 24), UDim2.new(1, -10, 0, 0)
 	local contentList = listLayout(S.content, 2)
+	contentList.HorizontalAlignment = Enum.HorizontalAlignment.Center
 	S.head.ZIndex, S.accent.ZIndex = 2, 3
 	-- depth: the header is lit from above, the card drops a soft shadow on the panel
 	fx.shade(S.head, 0.26)
@@ -2474,7 +2482,7 @@ function fx.bevel(inst, depth, force)
 		g.Name = "\0Bevel"
 		g.Rotation = 90
 		g.Color = ColorSequence.new(Color3.new(1, 1, 1), Color3.fromRGB(110, 110, 110))
-		g.Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0), NumberSequenceKeypoint.new(0.5, 0.55), NumberSequenceKeypoint.new(1, 0.7) })
+		g.Transparency = inst.Name == "Panel" and NumberSequence.new(0) or NumberSequence.new({ NumberSequenceKeypoint.new(0, 0), NumberSequenceKeypoint.new(0.5, 0.55), NumberSequenceKeypoint.new(1, 0.7) })
 		g.Parent = st
 	end
 end
@@ -3004,7 +3012,7 @@ function Library:Button(Data)
 	Data = Data or {}
 	local section = self
 	local B = Build.Button(section.Items["Content"].Instance)
-	B.Root.Size = UDim2.new(1, 0, 0, 22)
+	B.Root.Size = UDim2.new(1, -2, 0, 22)
 	B.label.Text = tostring(field(Data, "Name", "name") or "Button")
 	Library.attachTooltip(B.Root, field(Data, "Tooltip", "tooltip"))
 	Library.regSearch(section, B.Root, B.label.Text)
@@ -3017,9 +3025,14 @@ function Library:Button(Data)
 	function obj:SubButton(d)
 		d = d or {}
 		-- two buttons share the row: this one is halved and a new one is placed beside it
+		local row = Instance.new("Frame")
+		row.Name = "\0"
+		row.BackgroundTransparency, row.BorderSizePixel = 1, 0
+		row.Size, row.LayoutOrder = UDim2.new(1, -2, 0, 22), B.Root.LayoutOrder
+		row.Parent = B.Root.Parent
 		B.Root.Size = UDim2.new(0.5, -2, 0, 22)
-		local list = Library.listLayout(B.Root.Parent, 4)
-		local sub = Build.Button(section.Items["Content"].Instance)
+		B.Root.Parent = row
+		local sub = Build.Button(row)
 		sub.Root.Size = UDim2.new(0.5, -2, 0, 22)
 		sub.Root.Position = UDim2.new(0.5, 2, 0, 0)
 		sub.label.Text = tostring(field(d, "Name", "name") or "Button")
@@ -3038,7 +3051,7 @@ function Library:Buttons(List)
 	local row = Instance.new("Frame")
 	row.Name = "\0"
 	row.BackgroundTransparency, row.BorderSizePixel = 1, 0
-	row.Size = UDim2.new(1, 0, 0, 26)
+	row.Size = UDim2.new(1, -2, 0, 26)
 	row.Parent = section.Items["Content"].Instance
 	local GAP = 6
 	local out = {}
@@ -4100,7 +4113,7 @@ function Library:Watermark(Text, Icon)
 	root.ZIndex = 1500
 	local pad = Instance.new("UIPadding", root)
 	pad.PaddingRight = UDim.new(0, 8)
-	if Wm.line then Wm.line.Size = UDim2.new(1, 8, 0, 2) Wm.line.ZIndex = 1502 end
+	if Wm.line then Wm.line.Size = UDim2.new(1, 6, 0, 2) Wm.line.ZIndex = 1502 end
 	if Wm.line and Library.fx.glimmer then pcall(Library.fx.glimmer, Wm.line, { Host = root, Below = 4, Period = 3.5, Overlay = true }) end
 	Library.fx.shadow(root, { radius = 10, transparency = 0.3 })
 	Library.fx.bevel(root, 0.1)
@@ -4165,7 +4178,7 @@ function Library:KeybindList()
 		R.text.ZIndex, R.key.ZIndex = 1503, 1503
 		R.text.Position, R.text.Size = UDim2.new(), UDim2.new(1, -52, 1, 0)
 		R.text.TextTruncate = Enum.TextTruncate.AtEnd
-		R.key.AnchorPoint, R.key.Position, R.key.Size = Vector2.new(1, 0), UDim2.new(1, 0, 0, 0), UDim2.new(0, 60, 1, 0)
+		R.key.AnchorPoint, R.key.Position, R.key.Size = Vector2.new(1, 0), UDim2.new(1, 0, 0, -1), UDim2.new(0, 60, 1, 0)
 		R.key.FontFace = Library.FontBold
 		local row = { Instance = R.Root, Label = R.text }
 		local mode, name, key, status, shown = Mode, Name, Key, false, true
