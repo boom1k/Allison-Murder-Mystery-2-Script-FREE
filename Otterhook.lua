@@ -1713,7 +1713,7 @@ function Library.Logo() return Build.IconAsset.otter end
 -- by the grip in the bottom-right corner. Every call makes another window (a second one opens offset from the first).
 function Library:Window(Data)
 	Data = Data or {}
-	local name = field(Data, "Name", "name") or "Otterhook.cc"
+	local name = field(Data, "Name", "name") or "Otterhook.xyz"
 	local size = field(Data, "Size", "size")
 	local fx = Library.fx
 	local W = Build.Window(self.Holder.Instance)
@@ -4137,7 +4137,7 @@ function Library:Watermark(Text, Icon)
 	Wm.text.AutomaticSize = Enum.AutomaticSize.X
 	Wm.text.TextWrapped = false
 	Wm.text.RichText = true
-	Wm.text.Text = tostring(Text or "Otterhook.cc")
+	Wm.text.Text = tostring(Text or "Otterhook.xyz")
 	Wm.text.ZIndex = 1502
 	Wm.logo.ZIndex = 1502
 	if Icon and Icon ~= "" then pcall(function() Wm.logo.Image = tostring(Icon) end) end
