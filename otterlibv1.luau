@@ -4098,6 +4098,20 @@ do
 		L.clearSamples(W.nav)
 		window._navList = innerList(W.nav, Enum.FillDirection.Vertical, 2)
 		window._navHL = highlight(W.nav, 6)
+		-- the nav card hugs its entries instead of running down to the footer
+		do
+			local navList, lay = window._navList, window._navList:FindFirstChildOfClass("UIListLayout")
+			local pad = navList:FindFirstChildOfClass("UIPadding")
+			local maxH = W.nav.Size.Y.Offset
+			local function fitNav()
+				local k = L.scaleOf(W.nav)
+				local h = lay.AbsoluteContentSize.Y / k
+				if pad then h += pad.PaddingTop.Offset + pad.PaddingBottom.Offset else h += 8 end
+				h = math.clamp(math.ceil(h), 40, math.max(maxH, 40))
+				W.nav.Size = UDim2.new(W.nav.Size.X.Scale, W.nav.Size.X.Offset, 0, h)
+			end
+			if lay then lay:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(fitNav) task.defer(fitNav) end
+		end
 
 		-- header sub-tabs: a segmented control that hugs its segments
 		L.clearSamples(W.tabs)
